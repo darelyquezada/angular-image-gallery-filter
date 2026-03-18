@@ -1,0 +1,14 @@
+<div class="buttons">
+    <button (click)="filterByCategory('all')">All</button>
+    <button (click)="filterByCategory('cat')">Cat</button>
+    <button (click)="filterByCategory('dog')">Dog</button>
+    <button (click)="filterByCategory('hamster')">Hamster</button>
+</div> 
+
+<div class="gallery-grid">
+    <div class="card" *ngFor="let img of filteredImages">
+        <img [src]="img.url" [alt]="img.title">
+        <p>{{img.title}}</p>
+        <span>{{img.category}}</span>
+    </div>
+</div>
